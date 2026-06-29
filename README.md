@@ -8,11 +8,13 @@ Developer with an interest in application security and building practical, well-
 
 ## Skills & Tech
 
-**Languages:** Python
+**Languages:** C/C++, JavaScript/Node.js, Python, Rust, CMake, SQL, Verilog
 
-**Security:** Web vulnerability testing (XSS, SQL injection, open redirects, CORS), authorized pentesting, CTF challenges
+**Platforms/Tools:** Linux/Ubuntu, macOS, Docker, VS Code/Cursor IDE, GitHub, Terminal/CLI, SSH 
 
-**Tools & Practices:** CLI tool design, BFS web crawling, HTTP/TLS, JSON reporting, Git, Docker
+**Web Development:** React, CSS, REST APIs
+
+**Hardware/Embedded:** ESP32-C3 (ESP-IDF), serial communication (uses `/dev/cu.usbmodem1101`), FPGA
 
 ---
 
