@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>William Wang — Developer</title>
+<meta name="description" content="William Wang — developer focused on application security and building practical, well-documented tools.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Will<span class="accent">W</span>.</a>
+    <nav class="site-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#ascii">Fun</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section id="top" class="hero">
+    <div class="wrap">
+      <p class="eyebrow">$ whoami</p>
+      <h1>William Wang</h1>
+      <p class="hero-lede">
+        Developer with an interest in <strong>application security</strong> and building
+        practical, well-documented tools. I like turning security concepts into clean,
+        usable software — and writing the docs to match.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="mailto:williamwang.wangyi@gmail.com">📫 Email me</a>
+        <a class="btn btn-ghost" href="https://github.com/wwang210" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+            0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01
+            1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
+            0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0
+            1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15
+            0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01
+            8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="wrap">
+      <h2><span class="hash">#</span> Skills &amp; Tech</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <div class="pills">
+            <span class="pill">C/C++</span>
+            <span class="pill">JavaScript / Node.js</span>
+            <span class="pill">Python</span>
+            <span class="pill">Rust</span>
+            <span class="pill">CMake</span>
+            <span class="pill">SQL</span>
+            <span class="pill">Verilog</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Platforms &amp; Tools</h3>
+          <div class="pills">
+            <span class="pill">Linux / Ubuntu</span>
+            <span class="pill">macOS</span>
+            <span class="pill">Docker</span>
+            <span class="pill">VS Code / Cursor</span>
+            <span class="pill">GitHub</span>
+            <span class="pill">Terminal / CLI</span>
+            <span class="pill">SSH</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Web Development</h3>
+          <div class="pills">
+            <span class="pill">React</span>
+            <span class="pill">CSS</span>
+            <span class="pill">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Hardware / Embedded</h3>
+          <div class="pills">
+            <span class="pill">ESP32-C3 (ESP-IDF)</span>
+            <span class="pill">Serial Communication</span>
+            <span class="pill">FPGA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <div class="wrap">
+      <h2><span class="hash">#</span> Featured Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-card-head">
+            <h3>
+              <a href="https://github.com/wwang210/project-larp" target="_blank" rel="noopener">
+                🎮 project-larp
+              </a>
+            </h3>
+            <span class="badge badge-wip" title="Actively being developed">
+              <span class="dot"></span> WIP
+            </span>
+          </div>
+          <p>
+            An AI agent that learns to play Pokémon FireRed by compiling a human strategy guide
+            into grounded, verifiable decisions instead of hand-tuned rewards. A local LLM reads
+            the guide alongside live game-memory state, hands navigation off to a RAM-grounded
+            planner, verifies outcomes against memory, and replans on failure — combining
+            reinforcement-learning research with a hierarchical LLM-planning architecture on top
+            of a real GBA emulator core.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Guide → reward compilation</strong> — turns walkthrough steps into unit-test-style RL signals</li>
+            <li><strong>Hierarchical LLM planner</strong> — a small local model decomposes objectives into executable tasks</li>
+            <li><strong>RAM-grounded execution</strong> — a frontier planner navigates and verifies against live memory, not pixels</li>
+          </ul>
+          <div class="pills">
+            <span class="pill pill-tech">Python</span>
+            <span class="pill pill-tech">Reinforcement Learning</span>
+            <span class="pill pill-tech">LLM Agents (Ollama)</span>
+            <span class="pill pill-tech">mGBA / Emulation</span>
+            <span class="pill pill-tech">Docker</span>
+            <span class="pill pill-tech">SvelteKit</span>
+            <span class="pill pill-tech">WebSockets</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-head">
+            <h3>
+              <a href="https://github.com/wwang210/web-vuln-scanner" target="_blank" rel="noopener">
+                🔎 web-vuln-scanner
+              </a>
+            </h3>
+          </div>
+          <p>
+            A lightweight Python CLI tool that crawls a target website and automatically checks
+            for common web security vulnerabilities. Built for educational use, authorized
+            penetration testing, and CTF challenges.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Reflected XSS</strong> — injects probe payloads and detects unescaped reflection</li>
+            <li><strong>SQL Injection</strong> — error-based detection plus boolean-blind indicators</li>
+            <li><strong>Open Redirect</strong> — flags redirect parameters that follow off-domain responses</li>
+            <li><strong>CORS Misconfiguration</strong> — probes for origin reflection with credentialed access</li>
+          </ul>
+          <p class="muted">
+            Crawls same-origin pages, scans every discovered parameter, and reports findings
+            color-coded by severity, with optional JSON export.
+          </p>
+          <div class="pills">
+            <span class="pill pill-tech">Python</span>
+            <span class="pill pill-tech">Security</span>
+            <span class="pill pill-tech">CLI</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="ascii" class="section ascii-section">
+    <div class="wrap">
+      <h2><span class="hash">#</span> Just for fun</h2>
+      <p class="muted small-lede">A little ASCII art corner. Scroll sideways on small screens.</p>
+      <figure class="terminal">
+        <figcaption class="terminal-bar">
+          <span class="terminal-dot dot-red"></span>
+          <span class="terminal-dot dot-yellow"></span>
+          <span class="terminal-dot dot-green"></span>
+          <span class="terminal-title">~/wwang210 — cat mascot.txt</span>
+        </figcaption>
+        <div class="ascii-scroll">
+          <pre class="ascii-art" aria-label="ASCII art of a small character rendered in text characters">
+ ********#**********+*********+****++++*******+***********************++*********************++****
+ *#*************************************+****+##**+**++**********************+************+*++*****
+ **********#*************#**+++**+*+*#***++***#+=*#+++++=---=*+**++++++***************+***+********
+ *******#*#****+***********#**++++***+*%%%*%##**+*+=*+*###%%#==-=++*###****+++*********+**********+
+ ****************+**+***+++-=*%%@@@@@@@*=*%#%:*-=**%%%%######%@%#*+=-:+#*+#****+**+*++********+++++
+ *******#*************+****#@@@@#==    ... :-=++@%####%#%#######*#@@%#=-+**+******#**********+*****
+ *****************+*+*+*#%@@%+*=:+=***#%@@@@#@@%%#%%%%#####%###%%#*+#@###++@#++++++***************+
+ **************+**+#=#@@#%%##++*+=-=#@@@%#@@#@%#%%+######%%%%#*#*#@**+*@+-=:=@@*+**++*+++******+***
+ ***********++**+**#%#*#%%+-+#%*+##*++**##=**#=*#*********#####%%%*%#%-:=@%: .=@*+*+++*************
+ *********+******#%%%%%@*=*@%:=*==*#%*-:-=**#####%#####*#**=*%%*=#%%#%@@+- @*%. #*#**+*****++**+***
+ #************=*%%***%*=+%%++#+#@@#=::+#++*#*#*%##########%@#++@@@*%##*%@@=   *@%=*=*+***+**+******
+ **#*****+***+*%#*##%%-*##+*##@%===+#@@@@@%%%%%%%####%%##*+=#%#  -%@###%%*%%+-: :@@+=+*+***********
+ #*********+**%%**%%*-####%#@%-=+++%@@@@@@@@@@@@@@@@@@@@@#%+%*+#@: +@#+*@%#@%=****-#%++******+*****
+ ***********#%###%%*+#%###+*# %@+-@@@@@@#++#%##@%@@#@#=*%@@##+%%=+%*:+*=:*%+*#.-+#@%@*=+********+++
+ **********+###**%#=%%%%#*#%-%%=*@@+:    .        .-*#*+=+%%**%:@# -: :#%++%%#@@#@#+#++++**********
+ ***********%#*%%#*+##%#+*#:#@**%+:.   ..       :..:-=*#++*#%***#-@*+*=--*-=::%*:%%@@@#++**********
+ ********++#####%*##%@****+@@#:*=:::.:.:            .:=++#+#@%+%+*%-#++*-..=%=+*#===+@@%=+*********
+ *******+*#%####**####++#*#%%==-.-::.                   .--:*%#+%-@#@@*++**+-=+ :.=**=:@++********+
+ *#******%%####*#%###%=++#*@%-.::=-: ...                . .::-##%#-*=@@*%%=%@=+#+-#-*%###=+******+*
+ ******+=##*#####*###@*+@=#@*==...:...    .                ..-=##@%+.-#@%%#%=*-=@#-+.-%@%*+***+**+*
+ ******+*%#####*###**%=*##%%++.:-...-. ..   .                -+##%#@==--@@*=%#*++#@#%*+*%#+********
+ ********####+####*#%%+#@#%#=-:=-:-... .                        -%*@%#%=:*%*+@+@=+@%@##@**=+**+***+
+ ******++%##*########++**%**--===-::.                             *@@@@@-.*@#%@#*#*##%##@*++*+*****
+ ********@####*#######*###**+----:.                                  @@@@- @#*@*%###%*#%@#++*****+*
+ ********%%########%%+%%:#*-                                           +@@*  #@@+*++*@%#%+=++******
+ *********%#########*#@=+*.-%@@%*#@@@@+=              .-@@@@@@@@@@@@@@# -@@@  :@%*:*:@%#*+*+*******
+ **#****++%#####*#%*=@#=-=@@@%#@@@@@@@@@@@+:    .   -.=@@@@@-%@@@@+   %@@@*@@  @@=@#+#*+%++********
+ ********+%%#####%@*%%#*#@%+-+=   .-*%@@@@*+-   .   -:                      .# *@-*-%= +*+****++**+
+ *****+*++%%#####@@@@#+::    ..           =%@#+          .                      @@%.%=.%***********
+ ********+*#%##*@@    *.=:-=.                +-      . :. -=-  :=%+         @ %=@@@:@%@@:*+********
+ ********++##%#*@@:=@@-:#+=--*@@@@@@#@@   *# ##=      -*##@@@@@@ @.@@@@@@   *   @%@=# @=******+****
+ *********+#%%%@@@@.- - +=*@@@.  @@@@# @@  *+#: @@# %  #::#  @@@@    ::.--- @   @  @@*@*++*****+++*
+ **********%@++* #@ ==. .::-==:+:       :@.#@:#    %@     =+                *   @@ * .@++**********
+ **********+#.%#.@@ :+ :.==*+++:   .:*+-..*@: #.        .=: .-==-=-.        +   @@   @%*********+**
+ ***********#+.@ @@ -: = -..:--++=:   ..:-**  @=          :-               #    @@  @@**+***+***+**
+ **#*********%. -@@..* :*:.  .   ...:--..-#.:+%=     .+     .:...              .@@ .@%++**+********
+ **#*********#@+ *@# =+ -*=    ..:-:.   -*  :+#:      =                  ..    @%  @@******+++*****
+ *************#@% @@.-##               . .+@+**.       ++           .         @=   @@+******+****++
+ ***************@ -@#.-=#*-. :...:.  .-#*=*#++-         =+==+  :.            -.   @@#**************
+ #**************%%  @=-------.... -#*+-::=***+.         .                    *   @@#****+**********
+ **+*************%@.#-:-+-=--:.-:.      -@: ..                              -    @@++++***+*****+**
+ *##**#*#*********@# *=--===--.      ..=*# .:.            .:       %%            @#***********++***
+ ****+************%= ..----:=:.    .:-:%@@*@@@@%=:==@@@@   ..               .@@@@@***************+*
+ ****#***********##@@@.-::--===+::.  ::-*#@**#@@@@. :                       @@%%#++****************
+ ****#**************#@+ :-:=-:=-: ..  ...:--=**-                            @%*************+*******
+ **********#*********@% .=---:-:-::. . ..  .  .   -                        @@**********************
+ *****+**************#@. :-----:-::. ..   ..      +                        @%**********************
+ ***********+*********%@ .::--:=-.-:=-        *+   .-                     @@***************+*******
+ **************#******#@% .--===-=--=+=%@%@@@%+@@# .=@@@@=@@:            @@#*+*************+*******
+ *********************##@# .--:-=:-..:. %@@@@@@@@@@@#%*.:#@+=-          @@%************************
+ **********************+%@# .====-::..                              .  @@#*************************
+ **********************#+@@@.==++**=::.::.-+=                   :.    @@#**************************
+ **********************#*#@@ *-==+*+*++-===+%@@@@@@@@#=    ..      := @@+**********************#***
+ **********+***************@ :+*-:====++#*##+*=+@@@@@*--=-..      *:  @#+*******+************+*****
+ *********#**#***********+%@ ---**==---===-==+--                :%    @@#**************************
+ *****#***************#++#@@ -=--=#*==-.                      -@=     @#@#*************************
+ ********************++*##@= ---=-=+##+=-: : .              :@*       @=-@%#***********************
+ *******************++%#*@@ .:=-=+==-=#%@%##+-...      :-*@@+         @@ :#@#**********************
+ *****************++###*#@@ :--===++===-=+*@@@@@@@@@@@@@@=            :@ . =@@%*****************+**
+ *#*************+*%####**@% -=---===++===+====-::-:                    @.:*+ .@@@%*****************
+ **********+++*######***#@@ ----=--========+==-.                       @*=-+-. .:@@%#****##*******#
+ ******++**#%%####*#*####%@  -==--==---+==++=+*%#-..:.                 @-=#=+@*:-:-*@@@%%**********
+ #***#*%@#%######**####*%#@% .:--=:.-==--=+==+++*%+:.                  @..=+: .++-. ..-#@@@@%#*****
+ **#%#**#*##*###*###++*#++#@+ .--:-=:  :=+--:::::-.                   @@-+=+#%-*++**%==-: .=#@@@%#*
+ #****#**%#+***#*****%####*@@= ::--:::....::.                         @# :-:=+:=-+*+: = *#+--- =%@@
+ **#*#**#@*##%#+**#**##+#%+#%@+----:.:.::+=+-.                       %@=-#*#=+*%:--+-++#+=*-.-=...
+ **%****@*+#*#=*####**##%+::+*#+=--=.   ::=*#%##=-:-=-:              @@- - +-- +#.**===:%==+*-%+.%.
+ +*+#=+%%==+#*=%+#*+%##+++-=@# .-===--.    :-+-:---                 -@@-:-+*+@+++:-:=+:--:= ++=+.=*
+ +#**=@@*###++#*%@+#++*#**-=#@@+   -=:     -:-.                     %@+++*::..**+=*%.=@.==%*-*-#+-:
+ %*=*%#-*:+.+*##*@+**#++*@%+ @@@@#   =:   . .-=-=.-..             +@@@+#:-:@*-==:+ +=:: +*.%*-+-=+#
+ ==%%@@#:.=*=+++-++++#*#=*-+:+@#@@@@*          ..:.            :@@@@%@ *:-*:--.*+=*++*#*%- +==+*@=-
+ **-##@@@@::-+#***##=*+-+%#+.:@*##%@@@@@                    .@@@@#*#@@:=+:*-=#% #+==:=::::@%-:::--*
+ #*.+-==*@@@+=*-*+=*+#*@#=#:. @%***###@@@@@@@*         @@@@@@@#**###@@::=*=-@==-=-==+- #@#*=*#+*+-*
+ =*#%#**++*@@@#:-+=+**++=.*:# #%%+###**##%@@@@@@@@@@@@@@@@%#*****#*#@@=.+*=. +#.-+:=.%@-  @ :#+::-*
+ --=:-+=%@#. =+*%*+*+-#=@*#-: +@##***#*##*#*##****#*##*****####*=+##@*.-::.#+===# *=+==-#+-- -%*@#-
+ +*#%@@#:..-***#=*-#+#+====+*= @*##%#**##**########*###%##****++**##@+=%=: #-==-=+*#:++*==+@%+  :++</pre>
+        </div>
+        <figcaption class="terminal-caption">generated with love, rendered in monospace</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <p>This is my personal landing page. More projects and writing to come.</p>
+    <p class="footer-links">
+      <a href="mailto:williamwang.wangyi@gmail.com">williamwang.wangyi@gmail.com</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/wwang210" target="_blank" rel="noopener">github.com/wwang210</a>
+    </p>
+    <p class="muted small">&copy; <span id="year"></span> William Wang</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
